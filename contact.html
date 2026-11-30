@@ -3,7 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <title>Contact</title>
   </head>
-  <body></body>
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1 class="logo">
+          <span style="color: #ffc928">KRUSTY</span>
+          <span style="color: #f47b3a">KRAB</span>
+        </h1>
+
+        <!--This list is visible on desktop-->
+        <ol class="navbar-lst">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ol>
+
+        <!--The dropdown is visible on mobile-->
+        <div class="dropdown">
+          <!--technique for toggling the dropdown using a checkbox-->
+          <input type="checkbox" id="menu-toggle" />
+          <label for="menu-toggle">
+            <img
+              class="hamburger-icon"
+              src="./assets/images and icons/menu_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg"
+              alt=""
+            />
+          </label>
+          <ol class="navbar-lst-mobile">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ol>
+        </div>
+      </nav>
+    </header>
+
+    <footer class="footer">
+      <h1 class="footer-logo">
+        <span style="color: #ffc928">KRUSTY</span>
+        <span style="color: #f47b3a">KRAB</span>
+      </h1>
+
+      <div class="contact-info">
+        <p style="color: #ffc928">
+          <span style="color: #f47b3a">Address:</span> 831 Bottom Feeder Lane,
+          Bikini Bottom, Pacific Ocean
+        </p>
+
+        <p style="color: #ffc928">
+          <span style="color: #f47b3a">Phone:</span>555-501-1999
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>
