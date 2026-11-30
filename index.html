@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Homepage</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1 class="logo">
+          <span style="color: #ffc928">KRUSTY</span>
+          <span style="color: #f47b3a">KRAB</span>
+        </h1>
+
+        <!--This list is visible on desktop-->
+        <ol class="navbar-lst">
+          <li>Home</li>
+          <li>Menu</li>
+          <li>About</li>
+          <li>Contact</li>
+        </ol>
+
+        <!--The dropdown is visible on mobile-->
+        <div class="dropdown">
+          <!--technique for toggling the dropdown using a checkbox-->
+          <input type="checkbox" id="menu-toggle" />
+          <label for="menu-toggle">
+            <img
+              class="hamburger-icon"
+              src="./assets/images and icons/menu_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg"
+              alt=""
+            />
+          </label>
+          <ol class="navbar-lst-mobile">
+            <li>Home</li>
+            <li>Menu</li>
+            <li>About</li>
+            <li>Contact</li>
+          </ol>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <img
+          id="hero-bg"
+          src="./assets/images and icons/seafood-pic-hero.jpg"
+          alt=""
+        />
+        <div id="hero-body">
+          <h1 id="hero-header">A Taste of the Ocean.</h1>
+          <p id="hero-subheader">
+            Carefully crafted seafood made with fresh ingredients and bold
+            flavors.
+          </p>
+
+          <div id="hero-btns">
+            <button>Explore our Menu</button>
+            <button>Order Now</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="top-dishes">
+        <h2>Top Dishes</h2>
+        <div id="menu-items">
+          <article>
+            <div class="item-top-section">
+              <img src="./assets/images and icons/salmon-dish-pic.jpg" alt="" />
+              <p class="item-name">Pan-Seared Cedar-Plank Salmon</p>
+            </div>
+            <p class="item-desc">
+              A thick, flaky Atlantic salmon fillet seared to a crisp golden
+              crust, then finished on a smoking cedar plank. Served over a bed
+              of wild rice pilaf and drizzled with a sweet bourbon-maple glaze.
+            </p>
+          </article>
+          <article>
+            <div class="item-top-section">
+              <img
+                src="./assets/images and icons/garlic-butter-fish5.jpg"
+                alt=""
+              />
+              <p class="item-name">Garlic Butter Butterfish</p>
+            </div>
+            <p class="item-desc">
+              A delicate, melt-in-your-mouth white fish fillet pan-roasted in a
+              rich, bubbling garlic and lemon-herb butter sauce. Accompanied by
+              charred asparagus spears and creamy parmesan risotto.
+            </p>
+          </article>
+          <article>
+            <div class="item-top-section">
+              <img src="./assets/images and icons/scallop-pic.jpg" alt="" />
+              <p class="item-name">Cast-Iron Seared Scallops</p>
+            </div>
+            <p class="item-desc">
+              Jumbo wild-caught sea scallops seared in a hot cast-iron skillet
+              to achieve a perfect, caramelized crust. Served over a vibrant
+              sweet pea purée and finished with crispy prosciutto crumbles.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <h1 class="footer-logo">
+        <span style="color: #ffc928">KRUSTY</span>
+        <span style="color: #f47b3a">KRAB</span>
+      </h1>
+
+      <div class="contact-info">
+        <p style="color: #ffc928">
+          <span style="color: #f47b3a">Address:</span> 831 Bottom Feeder Lane,
+          Bikini Bottom, Pacific Ocean
+        </p>
+
+        <p style="color: #ffc928">
+          <span style="color: #f47b3a">Phone:</span>555-501-1999
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
