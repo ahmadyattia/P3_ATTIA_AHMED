@@ -43,11 +43,11 @@ body {
   padding: 0;
 }
 
-.navbar-lst li,
-.navbar-lst-mobile li {
+.navbar-lst li a,
+.navbar-lst-mobile li a {
   color: #f5e6c8;
   font-size: 1.5rem;
-  cursor: pointer;
+  text-decoration: none;
 }
 
 .dropdown {
