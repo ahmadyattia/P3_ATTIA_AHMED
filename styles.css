@@ -200,6 +200,27 @@ h2 {
   margin: 0;
 }
 
+.fade-in {
+  animation: fadeIn linear forwards;
+
+  /* Links the animation to the element entering the viewport */
+  animation-timeline: view();
+
+  /* Starts when the element enters the bottom (0%) and finishes at 30% up the screen */
+  animation-range: entry 0% entry 75%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @media (max-width: 48rem) {
   .footer {
     flex-direction: column;
