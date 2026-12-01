@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/contact.css" />
     <title>Contact</title>
   </head>
   <body>
@@ -43,6 +44,38 @@
       </nav>
     </header>
 
+    <main id="contact-main">
+      <h1 class="header page-title">Contact</h1>
+      <p id="top-message">
+        For any questions you may have, you can contact us directly through
+        email, phone, or submitting a message in the form below.
+      </p>
+
+      <h2 class="header section-title">Phone and Email</h2>
+
+      <p id="phone-text">555-501-1999</p>
+      <p id="email-text">krustykrab@gmail.com</p>
+
+      <h2 class="header section-title">Submit a Message</h2>
+
+      <form id="form">
+        <div>
+          <label for="full-name">*Full Name</label>
+          <input id="full-name" type="text" />
+        </div>
+        <div>
+          <label for="email">*Email</label>
+          <input id="email" type="text" />
+        </div>
+        <div>
+          <label for="message">*Message</label>
+          <textarea id="message"></textarea>
+        </div>
+
+        <button id="submit-btn" type="submit">Submit</button>
+      </form>
+    </main>
+
     <footer class="footer">
       <h1 class="footer-logo">
         <span style="color: #ffc928">KRUSTY</span>
@@ -56,7 +89,7 @@
         </p>
 
         <p style="color: #ffc928">
-          <span style="color: #f47b3a">Phone:</span>555-501-1999
+          <span style="color: #f47b3a">Phone:</span> 555-501-1999
         </p>
       </div>
     </footer>
